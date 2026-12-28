@@ -1,0 +1,8 @@
+video_id,ym,mentions,humor_type,affiliate_query,safe_for_work
+dQw4w9WgXcQ,2026-09,2,absurd,retro microphone,true
+dQw4w9WgXcQ,2026-11,2,absurd,retro microphone,true
+jNQXAC9IVRw,2026-08,1,animals,,true
+jNQXAC9IVRw,2026-10,2,animals,,true
+aqz-KE-bpKQ,2026-07,2,sketch,funny board game,true
+aqz-KE-bpKQ,2026-12,1,sketch,funny board game,true
+9bZkp7q19f0,2026-12,2,physical,party sunglasses,true
